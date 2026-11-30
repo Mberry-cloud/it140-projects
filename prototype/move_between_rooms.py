@@ -10,11 +10,11 @@ rooms = {
 
 
 current_room = "Great Hall"
-valid_directions = ["north", "south", "east", "west"]
+valid_directions = ["North", "South", "East", "West"]
 
 while current_room != "exit":
     print(f"\nYou are in the {current_room}.")
-    command = input('Enter your move (e.g. "go south") or "exit" to quit: ').strip().lower()
+    command = input('Enter your move (e.g. "go South") or "exit" to quit: ').strip().lower()
     if command == "exit":
         current_room = "exit"
         print("Thanks for playing! Come again!")
@@ -27,7 +27,7 @@ while current_room != "exit":
             else:
                 print("Not that way!")
         else:
-            print("Invalid direction. Please enter north, south, east, or west.")
+            print("Invalid direction. Please enter North, South, East, or West.")
     else:
         print("Invalid command. Please enter "go [direction]" or "exit".")
         
