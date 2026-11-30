@@ -31,7 +31,4 @@ while current_room != "Exit":
     else:
         print('Invalid command. Please enter "go [direction]" or "Exit".')
         
-
-        print('Invalid command. Please enter "go [direction]" or "Exit".')
         
-
