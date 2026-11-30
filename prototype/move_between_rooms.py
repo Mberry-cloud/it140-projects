@@ -18,7 +18,7 @@ while current_room != "Exit":
     if command == "Exit":
         current_room = "Exit"
         print("Thanks for playing! Come again!")
-    elif command.startswith("go "):
+    elif command.startswith("Go "):
         command_parts = command.split()
         if len(command_parts) == 2 and command_parts[1] in valid_directions:
             direction = command_parts[1]
@@ -29,6 +29,9 @@ while current_room != "Exit":
         else:
             print("Invalid direction. Please enter North, South, East, or West.")
     else:
+        print('Invalid command. Please enter "go [direction]" or "Exit".')
+        
+
         print('Invalid command. Please enter "go [direction]" or "Exit".')
         
 
