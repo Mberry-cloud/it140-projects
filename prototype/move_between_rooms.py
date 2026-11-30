@@ -3,20 +3,20 @@
 # A dictionary for the simplified dragon text game.
 # The dictionary links a room to other rooms.
 rooms = {
-    "Great Hall": {"south": "Bedroom"},
-    "Bedroom": {"north": "Great Hall", "east": "Cellar"},
-    "Cellar": {"west": "Bedroom"},
+    "Great Hall": {"South": "Bedroom"},
+    "Bedroom": {"North": "Great Hall", "East": "Cellar"},
+    "Cellar": {"West": "Bedroom"},
 }
 
 
 current_room = "Great Hall"
 valid_directions = ["North", "South", "East", "West"]
 
-while current_room != "exit":
+while current_room != "Exit":
     print(f"\nYou are in the {current_room}.")
-    command = input('Enter your move (e.g. "go South") or "exit" to quit: ').strip().lower()
-    if command == "exit":
-        current_room = "exit"
+    command = input('Enter your move (e.g. "go South") or "Exit" to quit: ').strip().title()
+    if command == "Exit":
+        current_room = "Exit"
         print("Thanks for playing! Come again!")
     elif command.startswith("go "):
         command_parts = command.split()
@@ -29,6 +29,6 @@ while current_room != "exit":
         else:
             print("Invalid direction. Please enter North, South, East, or West.")
     else:
-        print("Invalid command. Please enter "go [direction]" or "exit".")
+        print('Invalid command. Please enter "go [direction]" or "Exit".')
         
 
