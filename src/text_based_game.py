@@ -89,7 +89,7 @@ while True:
             current_room = rooms[current_room][direction]
         else:
             print("Can't go that way!")
-    elif move.lower(),startswith("get "):
+    elif move.lower().startswith("get "):
         item_name = move[4:].strip()
         if "item" in rooms[current_room] and rooms[current_room]["item"].lower() == item_name.lower():
             collected_item = rooms[current_room]["item"]
